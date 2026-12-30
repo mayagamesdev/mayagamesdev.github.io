@@ -19,11 +19,12 @@ a { color: var(--accent); text-underline-offset: 2px; }
 a:hover { text-decoration-thickness: 2px; }
 
 .hd { background: #fff; border-bottom: 1px solid #dddbd3; }
-.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; max-width: 760px; height: 72px; margin: 0 auto; padding: 0 20px; }
-.brand { display: block; line-height: 0; }
-.brand img { display: block; margin-top: 3px; }
+.bar { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; max-width: 760px; margin: 0 auto; padding: 16px 20px 20px; }
+/* the logo is real text (not a picture): the screen smooths real text much finer */
+.brand { font: 400 36px/1 Inter, sans-serif; letter-spacing: .06em; word-spacing: .02em; margin-left: -.077em; color: #1a1a1a; text-decoration: none; white-space: nowrap; text-rendering: geometricPrecision; }
+.brand i { font-style: normal; color: #ff3e12; }
 .bar nav { display: flex; gap: 26px; font-size: 16px; font-weight: 500; }
-.bar nav a { color: var(--ink); text-decoration: none; padding: 10px 0; }
+.bar nav a { color: var(--ink); text-decoration: none; }
 .bar nav a:hover { text-decoration: underline; }
 
 main { max-width: 760px; margin: 0 auto; padding: 28px 20px 40px; }
@@ -56,8 +57,8 @@ code { font-size: 0.9em; background: var(--card); border: 1px solid var(--line);
 @media (max-width: 520px) {
   body { font-size: 16px; }
   h1 { font-size: 32px; }
-  .bar { height: 62px; }
+  .bar { padding: 18px 20px 20px; }
   .bar nav { gap: 18px; font-size: 15px; }
-  .brand img { width: 142px; height: auto; }
+  .brand { font-size: 27px; }
   .game { flex-direction: column; align-items: flex-start; }
 }
